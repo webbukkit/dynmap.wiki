@@ -76,3 +76,4 @@ The available settings are defined as follows:
 
 - _maps_ : if defined, the _maps_ section provides all the definitions for the maps to be rendered for the world, in the order that they are presented on the map viewer.  If defined in a world's section in **worlds:**, any map definitions provided by the world's template are replaced.  For details on map definition, see [Map Configuration](https://github.com/webbukkit/dynmap/wiki/Configuring-Maps-and-Worlds-using-dmap) and [[HD Map Configuration]].
 
+- _showborder_ : if defined, the _showborder_ boolean toggles whether a red outline should appear on the map where the world border is located.
