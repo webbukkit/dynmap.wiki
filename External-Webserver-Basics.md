@@ -209,6 +209,7 @@ group | read, write and execute
 others | read, write and execute
 
 generally "$ chmod -R 770 standalone" should do fine, only use the others if you know what you are doing.
+If the command isn't working try "$ chmod 770 -R standalone" instead.
 
 This is to allow `sendmessage.php` to create the jsonfile. This is needed because its your Web Server creating the file and not the minecraft server.
 
