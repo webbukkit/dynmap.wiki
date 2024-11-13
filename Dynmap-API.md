@@ -11,7 +11,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly "us.dynmap:DynmapCoreAPI:3.7-beta-6"
+    compileOnly "us.dynmap:DynmapCoreAPI:3.7-beta-7"
 }
 ```
 
