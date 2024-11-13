@@ -27,7 +27,7 @@ dependencies {
         <dependency>
             <groupId>us.dynmap</groupId>
             <artifactId>DynmapCoreAPI</artifactId>
-            <version>3.7-beta-6</version>
+            <version>3.7-beta-7</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
