@@ -1,6 +1,6 @@
 Dynmap is a Google Maps-like map for your Minecraft server that can be viewed in a browser. Easy to set up when making use of Dynmap's integrated webserver which works out-of-the-box, while also available to be integrated into existing websites running on Apache and the like. Dynmap can render your worlds using different renderers, some suitable for performance, some for high detail.
 
-Supported for Minecraft 1.14.4+ on Spigot and Forge, and works with forks like Paper and SpongeForge.
+Supported for Minecraft 1.14.4+ on Spigot and Forge, and works with forks like Paper and SpongeForge. test
 
 The original project was developed for hMod by k-zed.
 
