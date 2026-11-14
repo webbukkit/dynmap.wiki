@@ -2,6 +2,15 @@ The Community Edition is a separate version of Dynmap, maintained by several cor
 
 This edition was made [with agreement](https://github.com/webbukkit/dynmap/pull/4262#issuecomment-5850894531) from [mikeprimm](https://github.com/webbukkit/dynmap/pull/4262#issuecomment-5851089336), the original author of Dynmap. He set up a community edition branch, maintained by @taranovegor, @jacob1, and @reusteur73, and gave us approval to continue support for Dynmap in his absence. In the future, he hopes to return to the project, and we'll consider whether to re-integrate the Community Edition changes into the main branch then.
 
+## Code
+[Community Edition Branch](https://github.com/webbukkit/dynmap/tree/v3.0-community-edition)
+
+[Pull Requests](https://github.com/webbukkit/dynmap/pulls)
+- Please submit your PR to the v3.0-community-edition branch, and Community Edition maintainers will review it
+
+[Report Issues](https://github.com/webbukkit/dynmap/issues)
+- Please clearly mark it as affecting the community edition
+
 ## Discuss
 
 [Discord](https://discord.gg/s3rd5qn)
