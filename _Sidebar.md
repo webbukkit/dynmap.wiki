@@ -5,6 +5,7 @@
 * **[[Resources]]**
 * **[[Credits]]**
 * **[[FAQ]]**
+* **[[Community Edition]]**
 
 ## **Setup**
 * **[[Base Plugin Settings]]**
