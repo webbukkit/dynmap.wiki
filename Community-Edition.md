@@ -2,6 +2,18 @@ The Community Edition is a separate version of Dynmap, maintained by several cor
 
 This edition was made [with agreement](https://github.com/webbukkit/dynmap/pull/4262#issuecomment-5850894531) from [mikeprimm](https://github.com/webbukkit/dynmap/pull/4262#issuecomment-5851089336), the original author of Dynmap. He set up a community edition branch, maintained by @taranovegor, @jacob1, and @reusteur73, and gave us approval to continue support for Dynmap in his absence. In the future, he hopes to return to the project, and we'll consider whether to re-integrate the Community Edition changes into the main branch then.
 
+## Downloads
+These links are **not live** until modrinth and curseforge approve them. We don't know how long that will take.
+
+**Spigot / Paper** 1.13.2 - 26.3  
+[Modrinth](https://modrinth.com/project/dynmap-ce) / [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/dynmap-community-edition)  
+
+**Fabric** 1.14.4 - 26.3  
+[Modrinth](https://modrinth.com/project/dynmap-ce) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dynmap-community-edition-fabric-forge)  
+
+**Forge** 1.17.1 - 26.3  
+[Modrinth](https://modrinth.com/project/dynmap-ce) / [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dynmap-community-edition-fabric-forge)  
+
 ## Code
 [Community Edition Branch](https://github.com/webbukkit/dynmap/tree/v3.0-community-edition)
 
