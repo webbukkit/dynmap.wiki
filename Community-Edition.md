@@ -18,7 +18,7 @@ These links are **not live** until modrinth and curseforge approve them. We don'
 [Community Edition Branch](https://github.com/webbukkit/dynmap/tree/v3.0-community-edition)
 
 [Pull Requests](https://github.com/webbukkit/dynmap/pulls)
-- Please submit your PR to the v3.0-community-edition branch, and Community Edition maintainers will review it
+- Please submit your PR to the v3.0-community-edition branch, and Community Edition maintainers will review it. To merge the code, the approval of two Community Edition maintainers is required (not counting the author of the PR).
 
 [Report Issues](https://github.com/webbukkit/dynmap/issues)
 - Please clearly mark it as affecting the community edition
